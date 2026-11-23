@@ -880,5 +880,54 @@
         "publishedAt": "2026-10-19T10:59:51Z"
       }
     }
+  },
+  {
+    "date": "2026-11-23",
+    "npm": {
+      "downloads24h": 7,
+      "downloads7d": 302,
+      "version": "0.9.2",
+      "publishedAt": "2026-11-17T22:39:03.689Z"
+    },
+    "github": {
+      "stars": 0,
+      "forks": 0,
+      "watchers": 0,
+      "openIssues": 3,
+      "openPullRequests": 0,
+      "contributors": 2,
+      "contributorsMayBeTruncated": false,
+      "recentCommits": [
+        {
+          "sha": "b5bf4e653986d27f2af4fb86bc1235a7449d8ad3",
+          "date": "2026-11-17T23:33:47Z",
+          "message": "docs: strengthen discovery SEO (package metadata, README intro, registry description)"
+        },
+        {
+          "sha": "a70039957029580134b0d8f6d13d2324a0fbe2b2",
+          "date": "2026-11-17T22:34:39Z",
+          "message": "Merge pull request #13 from petrovicistefan/fix/release-npm-ci"
+        },
+        {
+          "sha": "7774e8e15ad0719dbf701724f6f994d0bf6bec8f",
+          "date": "2026-11-17T22:34:32Z",
+          "message": "fix(ci): install deps before npm publish in Release"
+        },
+        {
+          "sha": "97e8ab91e539188f3a3f0430fdee11b3d1f370c5",
+          "date": "2026-11-17T22:19:59Z",
+          "message": "Merge pull request #12 from petrovicistefan/release/0.9.2"
+        },
+        {
+          "sha": "d33e7c0aa581f7a76ae742f804adccc6c9e43799",
+          "date": "2026-11-17T22:19:52Z",
+          "message": "release: 0.9.2 file-boundary fixes and version source of truth"
+        }
+      ],
+      "latestRelease": {
+        "tag": "v0.9.2",
+        "publishedAt": "2026-11-17T22:29:45Z"
+      }
+    }
   }
 ]
